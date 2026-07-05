@@ -1,0 +1,19 @@
+{
+  "name": "mutahus-global",
+  "version": "1.0.0",
+  "description": "Mutahus Global school van service website with MongoDB backend functions",
+  "main": "app.js",
+  "scripts": {
+    "dev": "netlify dev",
+    "start": "netlify dev",
+    "build": "echo \"Static site - no build step required\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.8.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.36.2"
+  }
+}
